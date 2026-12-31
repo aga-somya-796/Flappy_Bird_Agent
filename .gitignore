@@ -1,0 +1,41 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Training logs and TensorBoard
+runs/
+logs/
+*.log
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.bak
